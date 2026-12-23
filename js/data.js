@@ -171,7 +171,8 @@ const SITE_DATA = {
       photos: [
         { file: "images/dogs/luna-01-lying-field.jpg", alt: "Medieval's Luna standing outdoors in a private yard" }
       ],
-    }
+    },
+    { id: "knight", name: "Knight", role: "Future Breeding Male", sex: "Male", bio: ["Knight is a young male being raised with our breeding program in mind.", "He is currently receiving all of his health testing and veterinary checks, as required for a young dog that may be bred in the future. His results and documentation will be added to our Health Testing & Certifications page as they become available, and no breeding decisions will be made until that testing is complete."], healthTests: [], photos: [ { file: "images/puppies/knight-black-puppy-sitting.jpg", alt: "Knight, a young black Cane Corso, sitting on a paved driveway" } ] }
   ],
 
   litters: [
@@ -295,7 +296,8 @@ const SITE_DATA = {
           explanation: "Medieval's Luna's health-testing documentation will be added once age-appropriate testing has been completed and the records are available for publication."
         }
       ]
-    }
+    },
+    { dogId: "knight", dogName: "Knight", photo: "images/puppies/knight-black-puppy-sitting.jpg", photoAlt: "Knight, a young black Cane Corso being raised for the Medieval Cane Corso breeding program", items: [ { category: "Health Testing", title: "Health Testing in Progress", issuer: "Medieval Cane Corso", dateOfReport: null, result: null, explanation: "Knight is currently completing his health testing and veterinary checks. Results and documentation will be added here once they are available." } ] }
   ],
 
   reviews: {
@@ -433,7 +435,6 @@ const SITE_DATA = {
     { file: "images/puppies/puppy-held-blanket.jpg", alt: "Cane Corso puppy being held gently", category: "behind-the-scenes" },
     { file: "images/puppies/puppy-sleeping-fireplace.jpg", alt: "Cane Corso puppy sleeping by a fireplace", category: "behind-the-scenes" },
     { file: "images/puppies/puppy-pumpkin-seasonal.jpg", alt: "Cane Corso puppy in a pumpkin, seasonal photo", category: "puppies" },
-    { file: "images/puppies/knight-black-puppy-sitting.jpg", alt: "Knight, a black Cane Corso puppy. Knight is being raised with our breeding program in mind and is receiving all of his health testing and veterinary checks, as required for a young dog that may be bred in the future.", category: "puppies" },
     { file: "images/dogs/sir-shadow-01-standing-hedge.jpg", alt: "Sir Shadow, Medieval Cane Corso's foundation sire, standing beside a cedar hedge", category: "breeding-dogs" },
     { file: "images/dogs/sir-shadow-02-alert-hedge.jpg", alt: "Sir Shadow, Medieval Cane Corso's foundation sire, standing alert near a cedar hedge", category: "breeding-dogs" },
     { file: "images/dogs/sir-shadow-03-lying-mossy-tree.jpg", alt: "Sir Shadow, Medieval Cane Corso's foundation sire, lying on a gravel path beside a large mossy tree", category: "breeding-dogs" },
