@@ -158,7 +158,7 @@ const SITE_DATA = {
     {
       id: "medievals-luna",
       name: "Medieval's Luna",
-      role: "Future / Developing Female",
+      role: "Future Prospect",
       sex: "Female",
       ageDisplay: "10 months",
       bio: [
@@ -172,7 +172,7 @@ const SITE_DATA = {
         { file: "images/dogs/luna-01-lying-field.jpg", alt: "Medieval's Luna standing outdoors in a private yard" }
       ],
     },
-    { id: "knight", name: "Knight", role: "Future Breeding Male", sex: "Male", bio: ["Knight is a young male being raised with our breeding program in mind.", "He is currently receiving all of his health testing and veterinary checks, as required for a young dog that may be bred in the future. His results and documentation will be added to our Health Testing & Certifications page as they become available, and no breeding decisions will be made until that testing is complete."], healthTests: [], photos: [ { file: "images/puppies/knight-black-puppy-sitting.jpg", alt: "Knight, a young black Cane Corso, sitting on a paved driveway" } ] }
+    { id: "knight", name: "Knight", role: "Future Prospect", sex: "Male", bio: ["Currently under evaluation as we continue to assess his development, temperament, and overall conformation."], healthTests: [], photos: [ { file: "images/puppies/knight-black-puppy-sitting.jpg", alt: "Knight, a young black Cane Corso, sitting on a paved driveway" } ] }
   ],
 
   litters: [
